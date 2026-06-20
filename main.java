@@ -16,7 +16,12 @@ public class Main
 		float s = sc.nextFloat();
 			System.out.print("Pleace enter the marks obtained in Art  = ");
 		float m2 = sc.nextFloat();
-		float sum = (m1+e+h+s+m2)/500*100;
-		System.out.print("you got " + sum +"% ");
+		float sum = (m1+e+h+s+m2)/500*100; 
+		if (m1<=100 && e<=100 && h<=100 && s<=100 && m2<=100){
+		    System.out.print("you got " + sum +"% ");
+		}
+		else {
+		    System.out.print(" You enter the wrong number!");
+		}
 	}
 }
